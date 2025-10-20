@@ -1,6 +1,6 @@
 # IO Quantum 101 Labs
 
-Welcome to the **IO Quantum Summer School 2025** at [IO Scholar Community](https://ioscholar.com)! 🚀
+Welcome to the **IO Quantum Summer School 2025** at [IO Circle Community](https://circle.hoaio.com)! 🚀
 
 This repository contains hands-on laboratory exercises designed to provide you with a foundational understanding of Quantum Computing, with a particular focus on designing and implementing quantum algorithms using [Qiskit SDK](https://github.com/Qiskit/qiskit).
 
@@ -95,13 +95,7 @@ Navigate to the lab directory and open the desired notebook file.
 - [Python Virtual Environments Guide](https://docs.python.org/3/library/venv.html)
 - [Conda Environment Guide](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html)
 
-## 🤝 IO Scholar Community
-
-This program is part of the IO Scholar Community's educational initiatives. Learn more and join our community at [https://www.ioscholar.com](https://www.ioscholar.com) for additional learning materials, discussions, and support.
-
-## 📄 License
-
-This educational content is provided for learning purposes as part of the IO Quantum Summer School program.
+This program is part of the IO Circle Community's educational initiatives. Learn more and join our community at [https://circle.hoaio.com](https://circle.hoaio.com) for additional learning materials, discussions, and support.
 
 ---
 
