@@ -1,6 +1,6 @@
 # IO Quantum 101 Labs
 
-Welcome to the **IO Quantum Summer School 2025** at [IO Circle Community](https://circle.hoaio.com)! 🚀
+Welcome to the **IO Quantum Summer School 2025** with [IO Scholar](https://ioscholar.com) and [QuantumAI.Cloud Hub](https://quantumai.cloud)! 🚀
 
 This repository contains hands-on laboratory exercises designed to provide you with a foundational understanding of Quantum Computing, with a particular focus on designing and implementing quantum algorithms using [Qiskit SDK](https://github.com/Qiskit/qiskit).
 
@@ -11,9 +11,11 @@ The IO Quantum Summer School is a comprehensive program that bridges theory and 
 ## 📚 Lab Exercises
 
 ### Lab 01 - Building "Hello Quantum" Programs with Qiskit
+
 **File:** `Lab01/Lab01.ipynb`
 
 **Topics Covered:**
+
 - Setting up your local quantum development environment
 - Introduction to Qiskit framework
 - Building your first quantum program
@@ -21,6 +23,7 @@ The IO Quantum Summer School is a comprehensive program that bridges theory and 
 - Understanding quantum randomness principles
 
 **Prerequisites:**
+
 - Python 3.8+ installed
 - Virtual environment setup (venv or Conda)
 - Basic understanding of Python programming
@@ -32,7 +35,7 @@ The IO Quantum Summer School is a comprehensive program that bridges theory and 
 First, clone this repository to your local machine:
 
 ```bash
-git clone https://github.com/ioscholar/io-quantum-101.git
+git clone https://github.com/qachub/io-quantum-101.git
 cd io-quantum-101
 ```
 
@@ -41,6 +44,7 @@ cd io-quantum-101
 Create and activate a virtual environment:
 
 **Using venv:**
+
 ```bash
 python -m venv ioq
 source ioq/bin/activate  # On macOS/Linux
@@ -49,6 +53,7 @@ ioq\Scripts\activate     # On Windows
 ```
 
 **Using Conda:**
+
 ```bash
 conda create -n ioq python=3.9
 conda activate ioq
@@ -61,16 +66,19 @@ pip install -r requirements.txt
 ```
 
 **Main Dependencies:**
-- `qiskit==2.1.1` - Quantum computing framework
-- `qiskit-aer==0.17.1` - High-performance quantum circuit simulator
-- `qiskit_ibm_runtime==0.41.0` - IBM Quantum runtime services
-- `matplotlib==3.10.5` - Plotting and visualization
+
+- `qiskit==2.4.0` - Quantum computing framework
+- `qiskit-aer==0.17.2` - High-performance quantum circuit simulator
+- `qiskit_ibm_runtime==0.46.0` - IBM Quantum runtime services
+- `matplotlib==3.10.8` - Plotting and visualization
 - `pylatexenc==2.10` - LaTeX encoding support
 
 ### 4. Launch Jupyter Notebook
+
 Navigate to the lab directory and open the desired notebook file.
 
 **Recommended IDEs:**
+
 - [Visual Studio Code](https://code.visualstudio.com/) - Free, powerful code editor with excellent Jupyter notebook support
 - [Cursor](https://cursor.sh/) - AI-powered code editor built on VS Code with enhanced coding assistance
 
@@ -84,6 +92,7 @@ Navigate to the lab directory and open the desired notebook file.
 4. **Local Simulation:** Due to regional restrictions, we run quantum simulations locally instead of on IBM's cloud hardware
 
 ### Lab Structure:
+
 - **Markdown cells:** Explanations and instructions
 - **Code cells:** Hands-on quantum programming exercises
 - **Visualization:** Quantum circuit diagrams and result plots
@@ -95,7 +104,7 @@ Navigate to the lab directory and open the desired notebook file.
 - [Python Virtual Environments Guide](https://docs.python.org/3/library/venv.html)
 - [Conda Environment Guide](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html)
 
-This program is part of the IO Circle Community's educational initiatives. Learn more and join our community at [https://circle.hoaio.com](https://circle.hoaio.com) for additional learning materials, discussions, and support.
+This program is part of the QuantumAI.Cloud's educational initiatives. 
 
 ---
 
