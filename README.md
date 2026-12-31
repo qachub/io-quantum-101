@@ -1,12 +1,12 @@
 # IO Quantum 101 Labs
 
-Welcome to the **IO Quantum Summer School 2025** with [IO Scholar](https://ioscholar.com) and [QuantumAI.Cloud Hub](https://quantumai.cloud)! 🚀
+Welcome to **IO Quantum 101** with [IO Scholar](https://ioscholar.com) and [QuantumAI.Cloud Hub](https://quantumai.cloud)! 🚀
 
 This repository contains hands-on laboratory exercises designed to provide you with a foundational understanding of Quantum Computing, with a particular focus on designing and implementing quantum algorithms using [Qiskit SDK](https://github.com/Qiskit/qiskit).
 
 ## 🎯 Program Overview
 
-The IO Quantum Summer School is a comprehensive program that bridges theory and practice in quantum computing. Each lab exercise has been carefully developed to help you apply concepts from reading materials and lectures, ensuring a comprehensive learning experience grounded in practical quantum programming using Qiskit.
+IO Quantum 101 is a comprehensive program that bridges theory and practice in quantum computing. Each lab exercise has been carefully developed to help you apply concepts from reading materials and lectures, ensuring a comprehensive learning experience grounded in practical quantum programming using Qiskit.
 
 ## 📚 Lab Exercises
 
@@ -19,14 +19,43 @@ The IO Quantum Summer School is a comprehensive program that bridges theory and 
 - Setting up your local quantum development environment
 - Introduction to Qiskit framework
 - Building your first quantum program
-- Constructing quantum circuits for true random number generation
+- Constructing quantum circuits for random number generation
 - Understanding quantum randomness principles
 
 **Prerequisites:**
 
-- Python 3.8+ installed
+- Python 3.10 to 3.14 installed (3.13 recommended)
 - Virtual environment setup (venv or Conda)
 - Basic understanding of Python programming
+
+### Lab 02 - Entanglement in Action
+
+**File:** `Lab02/Lab02.ipynb`
+
+**Topics Covered:**
+
+- The four Bell states
+- GHZ states on three and on n qubits
+- Quantum teleportation
+
+### Lab 03 - The Deutsch–Jozsa Algorithm
+
+**File:** `Lab03/Lab03.ipynb`
+
+**Topics Covered:**
+
+- Constant and balanced oracles
+- The Deutsch–Jozsa algorithm on 5 input qubits
+
+### Lab 04 - Grover's Algorithm
+
+**File:** `Lab04/Lab04.ipynb`
+
+**Topics Covered:**
+
+- The oracle and the diffusion operator
+- The best number of iterations
+- Grover's algorithm on 3 qubits
 
 ## 🛠️ Getting Started
 
@@ -55,7 +84,7 @@ ioq\Scripts\activate     # On Windows
 **Using Conda:**
 
 ```bash
-conda create -n ioq python=3.9
+conda create -n ioq python=3.13
 conda activate ioq
 ```
 
@@ -89,7 +118,7 @@ Navigate to the lab directory and open the desired notebook file.
 1. **Kernel Management:** If you restart the kernel, re-run all code cells from top to bottom
 2. **Pre-filled Code:** Do not modify cells with pre-written code in assignment section if you're unsure
 3. **Your Code Areas:** Look for comments like `### WRITE YOUR CODE BELOW THIS CELL ###`
-4. **Local Simulation:** Due to regional restrictions, we run quantum simulations locally instead of on IBM's cloud hardware
+4. **Local Simulation:** So that everyone can follow along, we run all labs as simulations on your own laptop, not on IBM's cloud hardware
 
 ### Lab Structure:
 
